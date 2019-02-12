@@ -1,4 +1,4 @@
-# Construção de um modelo preditivo.
+# Construção de um modelo preditivo para prever quais passageiros sobreviveram a tragédia.
 
 A primeira etapa consiste na extração dos dados disponibilizados (dados de treino e teste).
 
